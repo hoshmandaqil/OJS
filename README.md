@@ -64,3 +64,4 @@ improvements or bug fixes to the software.
 [doc-hub]: https://docs.pkp.sfu.ca/
 [php-unit]: https://phpunit.de/
 [gpl-licence]: docs/COPYING
+# OJS
