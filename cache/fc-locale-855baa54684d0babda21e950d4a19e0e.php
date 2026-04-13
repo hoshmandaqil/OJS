@@ -1,0 +1,5 @@
+<?php return array (
+  'plugins.generic.tinymce.name' => 'پلاگین TinyMCE',
+  'plugins.generic.tinymce.description' => 'با این پلاگین میتوان متون موجود در جعبه های متن را بصورتی که میخواهید ویرایش کنید. برای این کار از ویرایشگر محتوی <a href="https://www.tiny.cloud" target="_blank">TinyMCE</a> استفاده میشود.',
+  'plugins.generic.tinymce.settings' => 'تنظیمات',
+);
